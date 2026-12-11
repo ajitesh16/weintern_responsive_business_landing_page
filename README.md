@@ -1,6 +1,6 @@
 # Nexa Digital – Responsive Business Landing Page
 
-A modern, responsive business landing page for **Nexa Digital**, a conceptual digital agency focused on delivering creative digital solutions and technology services  built for the WeIntern Week 1's Task - Responsive Business Landing Page assignment.
+A modern, responsive business landing page for **Nexa Digital**, a conceptual digital agency focused on delivering creative digital solutions and technology services  built for the WeIntern Week 1's Task 2 - Responsive Business Landing Page assignment.
 
 ## 🎯 Objective
 
