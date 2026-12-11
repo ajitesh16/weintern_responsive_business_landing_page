@@ -1,9 +1,9 @@
-# Nexa Digital — Responsive Business Landing Page
+# Nexa Digital - Responsive Business Landing Page
 
-A modern responsive landing page for **Nexa Digital**, a fictional digital agency created for the WeIntern Web Development Internship — Task 2.
+A modern responsive landing page for **Nexa Digital**, a fictional digital agency created for the WeIntern Web Development Internship Week 1's Task 2.
 
 ## Live Demo
-Add your GitHub Pages URL here after deployment.
+https://ajitesh16.github.io/weintern_responsive_business_landing_page/
 
 ## Project overview
 Nexa Digital helps ambitious businesses grow through web experiences, brand identity, digital marketing, and SEO. The page introduces the agency, explains its services, builds trust, and encourages visitors to submit an enquiry.
@@ -44,12 +44,6 @@ nexa-digital-landing-page/
 ## Contact form note
 This is a front-end demonstration. The form validates required fields and prepares an email in the visitor's default email application. It does not store submissions or send data to a backend. `hello@nexadigital.example` is a fictional placeholder.
 
-## Screenshots for submission
-Add these screenshots to `screenshots/`:
-- `desktop-full-page.png` — full landing page desktop view
-- `mobile-hero.png` — hero section at mobile width
-- `services-section.png` — services cards
-- `contact-form.png` — contact form
 
 ## GitHub Pages deployment
 1. Create a separate repository, for example `weintern_task2_business_landing_page`.
