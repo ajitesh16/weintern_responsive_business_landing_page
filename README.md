@@ -1,57 +1,90 @@
-# Nexa Digital - Responsive Business Landing Page
+# Nexa Digital – Responsive Business Landing Page
 
-A modern responsive landing page for **Nexa Digital**, a fictional digital agency created for the WeIntern Web Development Internship Week 1's Task 2.
+A modern, responsive business landing page for **Nexa Digital**, a conceptual digital agency focused on delivering creative digital solutions and technology services  built for the WeIntern Week 1's Task - Responsive Business Landing Page assignment.
 
-## Live Demo
-https://ajitesh16.github.io/weintern_responsive_business_landing_page/
+## 🎯 Objective
 
-## Project overview
-Nexa Digital helps ambitious businesses grow through web experiences, brand identity, digital marketing, and SEO. The page introduces the agency, explains its services, builds trust, and encourages visitors to submit an enquiry.
+The objective of this project is to design and develop a professional business landing page using HTML, CSS, and JavaScript. The website demonstrates responsive design principles, structured content sections, modern UI styling, and interactive components.
 
-## Features
-- Responsive desktop, tablet, and mobile layouts
-- Sticky navigation with mobile hamburger menu
-- Hero section with value proposition and calls to action
-- Four service cards
-- About, selected work, process, and contact sections
-- Contact form with HTML validation and JavaScript email-app handoff
-- Accessible labels, skip link, keyboard focus, and reduced-motion support
-- Custom CSS illustrations; no separate image or icon downloads required
+## 🛠️ Tech Stack
 
-## Tech stack
-HTML5 · CSS3 (Grid, Flexbox, media queries) · Vanilla JavaScript
+- **HTML5** – Semantic website structure
+- **CSS3** – Responsive layouts, styling, transitions, and animations
+- **JavaScript** – Navigation and interactive functionality
+- **Git & GitHub** – Version control and project hosting
+- **GitHub Pages** – Website deployment
 
-## Folder structure
+## ✨ Features Implemented
+
+- Modern and professional landing page design.
+- Responsive navigation bar with mobile menu.
+- Hero section with prominent call-to-action.
+- Services section highlighting digital solutions.
+- About section introducing the agency.
+- Portfolio/work showcase with illustrative project concepts.
+- Process section explaining the workflow.
+- Contact section with form validation.
+- Responsive layouts for desktop, tablet, and mobile devices.
+- Custom CSS illustrations and visual elements.
+- Smooth hover effects and transitions.
+
+## 📁 Project Structure
+
 ```text
-nexa-digital-landing-page/
+weintern_responsive_business_landing_page/
+│
 ├── index.html
+│
 ├── css/
 │   └── style.css
+│
 ├── js/
 │   └── script.js
+│
 ├── screenshots/
-│   └── README.txt
+│
 ├── README.md
 └── .gitignore
 ```
 
-## Run locally
-1. Download or clone this repository.
-2. Open the folder in VS Code.
-3. Open `index.html` with Live Server, or open it directly in a browser.
-4. Keep the `css` and `js` folders beside `index.html`.
+## 🚀 Setup and Run Instructions
 
-## Contact form note
-This is a front-end demonstration. The form validates required fields and prepares an email in the visitor's default email application. It does not store submissions or send data to a backend. `hello@nexadigital.example` is a fictional placeholder.
+1. Clone the repository:
 
+   ```bash
+   git clone https://github.com/ajitesh16/weintern_responsive_business_landing_page.git
+   ```
 
-## GitHub Pages deployment
-1. Create a separate repository, for example `weintern_task2_business_landing_page`.
-2. Upload the **contents** of this folder (not the ZIP) to the repository root.
-3. Confirm `index.html` is at the repository root.
-4. Go to **Settings → Pages**.
-5. Select **Deploy from a branch**, choose `main` and `/(root)`, then save.
-6. Add your published URL to the Live Demo section above.
+2. Navigate to the project directory:
 
+   ```bash
+   cd weintern_responsive_business_landing_page
+   ```
+
+3. Open `index.html` in your web browser.
+
+Alternatively, open the project in Visual Studio Code and run it using the Live Server extension.
+
+## 🌐 Live Project
+
+[View Nexa Digital Landing Page](https://ajitesh16.github.io/weintern_responsive_business_landing_page/)
+
+## 📸 Screenshots
+
+Screenshots of the landing page will be available in the `screenshots/` directory.
+
+| Screenshot | Description |
+|---|---|
+| `Landing-page-desktop-view.png` | Desktop homepage |
+| `mobile-hero.png` | Mobile homepage |
+| `services-section.png` | Services section |
+| `contact-form.png` | Contact section |
+
+## 👨‍💻 Author
+
+**Ajitesh Jain**
+
+- GitHub: [@ajitesh16](https://github.com/ajitesh16)
 ---
-Nexa Digital is a fictional brand created for this internship assignment.
+
+*Developed as part of the WeIntern Web Development Internship – Week 1 Assignment.*
